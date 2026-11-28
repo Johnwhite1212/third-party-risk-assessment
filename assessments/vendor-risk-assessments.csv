@@ -1,0 +1,6 @@
+﻿Vendor ID,Vendor Name,Assessment Date,Service Category,Data Sensitivity,Inherent Likelihood,Inherent Impact,Inherent Risk Score,Inherent Risk Rating,Existing Controls,Control Effectiveness,Residual Likelihood,Residual Impact,Residual Risk Score,Residual Risk Rating,Risk Treatment,Assessment Status
+V-001,Amazon Web Services,2026-11-28,Cloud Infrastructure,Confidential,4,5,20,Critical,IAM policies; MFA; encryption; logging,Effective,2,5,10,High,Mitigate,Simulated Assessment Complete
+V-002,Stripe,2026-11-28,Payment Processing,Restricted,4,5,20,Critical,Payment tokenization; encryption; access controls,Partially Effective,3,5,15,High,Mitigate,Simulated Assessment Complete
+V-003,Microsoft,2026-11-28,Productivity and Identity Services,Confidential,3,5,15,High,MFA; identity protection; audit logging,Effective,2,4,8,Moderate,Monitor,Simulated Assessment Complete
+V-004,Twilio,2026-11-28,Customer Communications,Confidential,3,4,12,High,API authentication; encryption; access restrictions,Partially Effective,3,3,9,Moderate,Mitigate,Simulated Assessment Complete
+V-005,Datadog,2026-11-28,Monitoring and Observability,Confidential,3,4,12,High,Role-based access; encryption; monitoring,Effective,2,3,6,Moderate,Monitor,Simulated Assessment Complete

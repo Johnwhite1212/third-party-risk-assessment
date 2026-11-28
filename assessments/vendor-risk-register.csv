@@ -1,0 +1,13 @@
+﻿Risk ID,Vendor ID,Vendor Name,Risk Category,Risk Description,Likelihood,Impact,Risk Score,Risk Rating,Risk Owner,Risk Treatment,Status
+VR-001,V-001,Amazon Web Services,Access Management,Compromised privileged cloud credentials could result in unauthorized infrastructure access,4,5,20,Critical,Cloud Security Manager,Mitigate,Open
+VR-002,V-001,Amazon Web Services,Business Continuity,Insufficient disaster recovery validation could increase service recovery time following a major outage,3,5,15,High,IT Operations Manager,Mitigate,Open
+VR-003,V-001,Amazon Web Services,Data Protection,Improper cloud storage configuration could expose sensitive customer information,3,5,15,High,Cloud Security Manager,Mitigate,Open
+VR-004,V-002,Stripe,Data Protection,Unauthorized access to payment-related information could expose sensitive financial data,3,5,15,High,Data Protection Officer,Mitigate,Open
+VR-005,V-002,Stripe,Compliance,Insufficient independent assurance documentation could limit confidence in vendor control effectiveness,3,4,12,High,Compliance Manager,Mitigate,Open
+VR-006,V-002,Stripe,Availability,Payment processing disruption could prevent customers from completing transactions,3,5,15,High,Finance Manager,Mitigate,Open
+VR-007,V-003,Microsoft,Identity Management,Compromised identity credentials could provide unauthorized access to organizational resources,3,5,15,High,IT Security Manager,Mitigate,Open
+VR-008,V-003,Microsoft,Data Protection,Inadequate data retention or deletion practices could result in unauthorized data exposure,2,4,8,Moderate,Privacy Manager,Monitor,Open
+VR-009,V-004,Twilio,Incident Response,Delayed security incident notification could prevent timely organizational response,3,4,12,High,Security Operations Manager,Mitigate,Open
+VR-010,V-004,Twilio,Fourth-Party Risk,Insufficient subcontractor oversight could introduce unmanaged security exposure,3,4,12,High,Vendor Risk Manager,Mitigate,Open
+VR-011,V-005,Datadog,Data Protection,Sensitive information captured in infrastructure logs could be exposed through inadequate data handling controls,3,4,12,High,Security Operations Manager,Mitigate,Open
+VR-012,V-005,Datadog,Access Management,Excessive access to monitoring dashboards could expose sensitive operational information,2,4,8,Moderate,Cloud Security Manager,Monitor,Open

@@ -1,0 +1,26 @@
+﻿Control ID,Vendor ID,Security Domain,Control Description,Assessment Criteria,Control Status,Control Effectiveness,Evidence Reference,Identified Gap
+VC-001,V-001,Governance,Documented information security policies,Policies are approved and reviewed periodically,Assumed Implemented,Effective,EV-001,Independent policy evidence not collected
+VC-002,V-001,Access Management,Privileged access management,Privileged access follows least privilege principles,Assumed Implemented,Effective,EV-002,Access review evidence not collected
+VC-003,V-001,Access Management,Multi-factor authentication,Privileged accounts require MFA,Assumed Implemented,Effective,EV-003,MFA configuration evidence not collected
+VC-004,V-001,Data Protection,Encryption at rest,Sensitive data is encrypted at rest,Assumed Implemented,Effective,EV-004,Encryption evidence not collected
+VC-005,V-001,Business Continuity,Disaster recovery testing,Recovery procedures are periodically tested,Assumed Implemented,Partially Effective,EV-005,Independent recovery test results not collected
+VC-006,V-002,Governance,Security policy governance,Security policies are documented and maintained,Assumed Implemented,Effective,EV-006,Policy evidence not collected
+VC-007,V-002,Access Management,Periodic access reviews,User permissions are periodically reviewed,Assumed Implemented,Partially Effective,EV-007,Recent access review evidence not collected
+VC-008,V-002,Data Protection,Payment data protection,Payment information is protected using appropriate safeguards,Assumed Implemented,Effective,EV-008,Independent data protection evidence not collected
+VC-009,V-002,Incident Response,Incident notification,Security incidents are escalated according to contractual requirements,Assumed Implemented,Partially Effective,EV-009,Notification procedures not independently reviewed
+VC-010,V-002,Compliance,Independent assurance,Independent assurance documentation is available for review,Assumed Implemented,Partially Effective,EV-010,Current assurance documentation not collected
+VC-011,V-003,Governance,Security governance,Security responsibilities and policies are documented,Assumed Implemented,Effective,EV-011,Governance documentation not collected
+VC-012,V-003,Access Management,Identity protection,Identity access is protected through appropriate controls,Assumed Implemented,Effective,EV-012,Identity control evidence not collected
+VC-013,V-003,Data Protection,Data retention and deletion,Data is retained and securely deleted according to policy,Assumed Implemented,Partially Effective,EV-013,Deletion evidence not collected
+VC-014,V-003,Security Monitoring,Audit logging,Security-relevant events are logged and monitored,Assumed Implemented,Effective,EV-014,Logging configuration not independently reviewed
+VC-015,V-003,Compliance,Regulatory obligations,Applicable compliance obligations are identified,Assumed Implemented,Effective,EV-015,Compliance documentation not collected
+VC-016,V-004,Governance,Security governance,Information security policies are maintained,Assumed Implemented,Effective,EV-016,Policy evidence not collected
+VC-017,V-004,Access Management,API security,API access is authenticated and restricted,Assumed Implemented,Partially Effective,EV-017,API security evidence not collected
+VC-018,V-004,Incident Response,Incident response,Security incident response procedures are documented,Assumed Implemented,Partially Effective,EV-018,Response testing evidence not collected
+VC-019,V-004,Fourth-Party Risk,Subcontractor oversight,Subcontractors undergo appropriate security assessments,Assumed Implemented,Partially Effective,EV-019,Subcontractor assessment evidence not collected
+VC-020,V-004,Data Protection,Customer data protection,Customer data is protected through appropriate safeguards,Assumed Implemented,Effective,EV-020,Independent data protection evidence not collected
+VC-021,V-005,Governance,Security governance,Security policies and responsibilities are documented,Assumed Implemented,Effective,EV-021,Policy evidence not collected
+VC-022,V-005,Access Management,Role-based access control,Access permissions follow least privilege principles,Assumed Implemented,Effective,EV-022,Access review evidence not collected
+VC-023,V-005,Vulnerability Management,Vulnerability remediation,Vulnerabilities are identified and remediated within defined timelines,Assumed Implemented,Partially Effective,EV-023,Remediation evidence not collected
+VC-024,V-005,Security Monitoring,Security monitoring,Security events are logged and monitored,Assumed Implemented,Effective,EV-024,Monitoring configuration not independently reviewed
+VC-025,V-005,Compliance,Independent assurance,Independent security assurance documentation is available,Assumed Implemented,Partially Effective,EV-025,Current assurance documentation not collected

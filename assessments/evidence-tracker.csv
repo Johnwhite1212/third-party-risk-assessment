@@ -1,0 +1,26 @@
+﻿Evidence ID,Vendor ID,Security Domain,Evidence Description,Requested Evidence,Request Priority,Evidence Status,Review Status,Assigned Reviewer
+EV-001,V-001,Governance,Information security policy,Approved information security policy,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-002,V-001,Access Management,Privileged access controls,IAM policy and privileged access documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-003,V-001,Access Management,MFA enforcement,MFA configuration evidence,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-004,V-001,Data Protection,Encryption at rest,Encryption configuration documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-005,V-001,Business Continuity,Disaster recovery testing,Disaster recovery test results,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-006,V-002,Governance,Security policy documentation,Approved information security policy,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-007,V-002,Access Management,User access reviews,Recent user access review report,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-008,V-002,Data Protection,Payment data protection,Data encryption and tokenization documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-009,V-002,Incident Response,Incident notification procedures,Incident response and notification policy,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-010,V-002,Compliance,Independent security assurance,SOC 2 report or equivalent assurance documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-011,V-003,Governance,Security governance documentation,Information security governance policy,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-012,V-003,Access Management,Identity protection controls,Identity and access management documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-013,V-003,Data Protection,Data retention and deletion,Data retention and disposal policy,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-014,V-003,Security Monitoring,Security audit logging,Security logging and monitoring documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-015,V-003,Compliance,Compliance obligations,Compliance and regulatory documentation,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-016,V-004,Governance,Security governance policy,Approved security policy,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-017,V-004,Access Management,API access restrictions,API authentication and authorization documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-018,V-004,Incident Response,Security incident response,Incident response plan,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-019,V-004,Fourth-Party Risk,Subcontractor oversight,Subcontractor risk management policy,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-020,V-004,Data Protection,Customer data safeguards,Data protection and encryption documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-021,V-005,Governance,Information security policy,Approved information security policy,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-022,V-005,Access Management,Role-based access controls,RBAC policy and access review evidence,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-023,V-005,Vulnerability Management,Vulnerability remediation,Vulnerability scanning and remediation documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-024,V-005,Security Monitoring,Security monitoring controls,Logging and monitoring configuration documentation,High,Simulated - Not Collected,Not Reviewed,GRC Analyst
+EV-025,V-005,Compliance,Independent security assurance,SOC 2 report or equivalent assurance documentation,Moderate,Simulated - Not Collected,Not Reviewed,GRC Analyst

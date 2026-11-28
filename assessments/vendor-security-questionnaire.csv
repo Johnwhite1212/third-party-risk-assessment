@@ -1,0 +1,21 @@
+﻿Question ID,Vendor ID,Security Domain,Question,Vendor Response,Assessment Result,Reviewer Notes
+Q-001,V-001,Governance,Does the vendor maintain a documented information security program?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-002,V-001,Access Control,Are privileged accounts protected by multi-factor authentication?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-003,V-001,Encryption,Is customer data encrypted at rest and in transit?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-004,V-001,Incident Response,Does the vendor maintain a documented incident response plan?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-005,V-001,Business Continuity,Are disaster recovery plans tested periodically?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-006,V-002,Governance,Does the vendor maintain an independent security assurance report?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-007,V-002,Access Control,Are administrative accounts protected by MFA?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-008,V-002,Encryption,Is payment information protected using encryption and tokenization?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-009,V-002,Incident Response,Are security incidents reported to customers according to contractual requirements?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-010,V-002,Compliance,Does the vendor maintain applicable payment security compliance evidence?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-011,V-003,Identity Management,Are identity systems protected by MFA and conditional access controls?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-012,V-003,Data Protection,Are sensitive business records protected by access restrictions and encryption?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-013,V-003,Logging,Are identity and administrative activities logged and monitored?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-014,V-003,Incident Response,Does the vendor maintain a documented security incident response process?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-015,V-004,API Security,Are API credentials securely stored and rotated?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-016,V-004,Data Protection,Is customer contact information encrypted and access restricted?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-017,V-004,Incident Response,Does the vendor provide contractual security incident notification commitments?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-018,V-004,Third-Party Risk,Does the vendor assess the security of its subcontractors and subprocessors?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-019,V-005,Access Control,Are monitoring dashboards restricted through role-based access controls?,Simulated - Not Collected,Pending,Evidence not independently verified
+Q-020,V-005,Data Protection,Are infrastructure logs protected against unauthorized access and disclosure?,Simulated - Not Collected,Pending,Evidence not independently verified

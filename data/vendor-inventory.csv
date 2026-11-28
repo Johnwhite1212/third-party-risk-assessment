@@ -1,0 +1,6 @@
+﻿"Vendor ID","Vendor Name","Service Category","Business Owner","Data Classification","Business Criticality","System Access","Regulatory Exposure","Assessment Frequency","Vendor Status","Assessment Status"
+"V-001","Amazon Web Services","Cloud Infrastructure","Cloud Operations","Confidential","Critical","Privileged Infrastructure Access","High","Annual","Active","Simulated Assessment Complete"
+"V-002","Stripe","Payment Processing","Finance","Restricted","Critical","Payment and Transaction Data","High","Annual","Active","Simulated Assessment Complete"
+"V-003","Microsoft","Productivity and Identity Services","IT Operations","Confidential","High","Identity and Business Data","High","Annual","Active","Simulated Assessment Complete"
+"V-004","Twilio","Customer Communications","Customer Operations","Confidential","High","Customer Contact Information","Moderate","Annual","Active","Simulated Assessment Complete"
+"V-005","Datadog","Monitoring and Observability","Security Operations","Confidential","High","Infrastructure Logs and Telemetry","Moderate","Annual","Active","Simulated Assessment Complete"
